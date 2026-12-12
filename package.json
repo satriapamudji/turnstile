@@ -1,0 +1,26 @@
+{
+  "name": "turnstile",
+  "version": "0.5.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Buyer-first transparent ticketing, parametric venue sightlines, and offline-capable PWA ticket wallet",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,magenta \"npm run dev --workspace=@turnstile/api\" \"npm run dev --workspace=@turnstile/web\"",
+    "build": "npm run build --workspace=@turnstile/core && npm run build --workspace=@turnstile/api && npm run build --workspace=@turnstile/web",
+    "test": "npm run test --workspace=@turnstile/core && npm run test --workspace=@turnstile/api && npm run test --workspace=@turnstile/web",
+    "typecheck": "npm run typecheck --workspace=@turnstile/core && npm run typecheck --workspace=@turnstile/api && npm run typecheck --workspace=@turnstile/web",
+    "seed": "npm run seed --workspace=@turnstile/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

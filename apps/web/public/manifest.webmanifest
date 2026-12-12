@@ -1,0 +1,16 @@
+{
+  "name": "Turnstile — Transparent Ticketing",
+  "short_name": "Turnstile",
+  "description": "Buyer-first transparent ticketing with parametric venue sightlines and offline ticket wallet.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0b1120",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
